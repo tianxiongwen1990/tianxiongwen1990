@@ -16,6 +16,7 @@
 
 ### 最近在写
 
+- [同一颗五角星，为什么有 10 种画法？ · Quick, Draw! 回顾与互动](https://tianxiongwen1990.github.io/ai/#sketch)
 - [AI 说上海没岗位，它到底查了什么？ · 三种空结果实验](https://tianxiongwen1990.github.io/ai/#empty)
 - [耳朵沉下 8 厘米，泳池听起来就变了 · Web Audio 互动实验](https://tianxiongwen1990.github.io/ai/#waterline)
 - [模型答对了 11 道题，为什么还不能放心上线？](https://tianxiongwen1990.github.io/notes/eval.html)
